@@ -92,8 +92,8 @@ CREATE TABLE Payments (
 INSERT INTO Customers VALUES
 (1, 'Erish Yuvan', 01710000001, 'erishyuvan@gmail.com'),
 (2, 'Richard Kaynat', 01710000002, 'richardkaynat@gmail.com'),
-(3, 'Jehfil Ehsan', 01710000003, jehfilehsan@gmail.com),
-(4, 'Sayan Mugdho', 01710000004, sayanmugdho@gmail.com);
+(3, 'Jehfil Ehsan', 01710000003, 'jehfilehsan@gmail.com'),
+(4, 'Sayan Mugdho', 01710000004, 'sayanmugdho@gmail.com');
 -- Categories
 INSERT INTO Categories VALUES
 (1, 'Burger'),
@@ -120,10 +120,10 @@ INSERT INTO Job_Roles VALUES
 
 -- Employees
 INSERT INTO Employees VALUES
-(1, 'Karim Uddin', '01810000001', 45000.00, 1),
-(2, 'Rafiq Hasan', '01810000002', 30000.00, 2),
-(3, 'Jamal Hossain', '01810000003', 18000.00, 3),
-(4, 'Sadia Rahman', '01810000004', 22000.00, 4);
+(1, 'Sumaiya Akter Shimu', '01810000001', 45000.00, 1),
+(2, 'Tangila Akter Riya', '01810000002', 30000.00, 2),
+(3, 'Foysal Hasan Emon', '01810000003', 18000.00, 3),
+(4, 'Hamim Ahsan Yamin', '01810000004', 25000.00, 4);
 
 -- Orders
 INSERT INTO Orders VALUES
