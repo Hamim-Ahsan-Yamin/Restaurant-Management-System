@@ -93,14 +93,14 @@ Restaurant-Management-System/
 This project was completed as a group project by the following members:
 
 Team Member| Contributions
-Sumaiya Akter Shimu| Creating the project database tables.
-Tangila Akter Riya| Inserting data into the project tables.
+Tangila Akter Riya| Creating the project database tables.
+Sumaiya Akter Shimu| Inserting data into the project tables.
 Hamim Ahsan Yamin| Executing JOIN operations and creating the Entity Relationship (ER) Diagram.
 
 Individual Responsibilities
 
-- Sumaiya Akter Shimu: Responsible for creating the database tables and defining their structures.
-- Tangila Akter Riya: Responsible for inserting sample data into the database tables.
+- Tangila Akter Riya: Responsible for creating the database tables and defining their structures.
+- Sumaiya Akter Shimu: Responsible for inserting sample data into the database tables.
 - Hamim Ahsan Yamin: Responsible for executing SQL JOIN operations and designing the Entity Relationship (ER) Diagram.
 
 📌 Project Information
