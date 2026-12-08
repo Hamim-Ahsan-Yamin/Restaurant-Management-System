@@ -99,9 +99,9 @@ Hamim Ahsan Yamin | 252040 | Executing JOIN operations and creating the Entity R
 
 Individual Responsibilities
 
-- Tangila Akter Riya: Responsible for creating the database tables and defining their structures.
-- Sumaiya Akter Shimu: Responsible for inserting sample data into the database tables.
-- Hamim Ahsan Yamin: Responsible for executing SQL JOIN operations and designing the Entity Relationship (ER) Diagram.
+- Tangila Akter Riya | 252026 |: Responsible for creating the database tables and defining their structures.
+- Sumaiya Akter Shimu | 252007 |: Responsible for inserting sample data into the database tables.
+- Hamim Ahsan Yamin | 252040 |: Responsible for executing SQL JOIN operations and designing the Entity Relationship (ER) Diagram.
 
 📌 Project Information
 
