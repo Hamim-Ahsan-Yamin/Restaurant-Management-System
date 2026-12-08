@@ -86,7 +86,11 @@ Restaurant-Management-System/
 │
 ├── README.md
 │
-└── Restaurant-Management-System.sql
+└── RestaurantDB-Project
+│
+└── DBMS PROJECT
+│
+└── Restaurent-Management-System
 
 👥 Project Team Members & Contributions
 
