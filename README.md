@@ -93,9 +93,9 @@ Restaurant-Management-System/
 This project was completed as a group project by the following members:
 
 Team Member| Contributions
-Tangila Akter Riya| Creating the project database tables.
-Sumaiya Akter Shimu| Inserting data into the project tables.
-Hamim Ahsan Yamin| Executing JOIN operations and creating the Entity Relationship (ER) Diagram.
+Tangila Akter Riya | 252026 | Creating the project database tables.
+Sumaiya Akter Shimu | 252007 | Inserting data into the project tables.
+Hamim Ahsan Yamin | 252040 | Executing JOIN operations and creating the Entity Relationship (ER) Diagram.
 
 Individual Responsibilities
 
