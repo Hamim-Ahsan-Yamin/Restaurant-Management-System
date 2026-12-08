@@ -31,14 +31,14 @@ This project demonstrates how SQL can be used to create, manage, retrieve, updat
 This project contains 8 tables:
 
 No.| Table Name| Description
-1| Customers| Stores customer information
-2| Categories| Stores food categories
-3| Menu_Items| Stores food items and prices
-4| Job_Roles| Stores employee job roles
-5| Employees| Stores employee information
-6| Orders| Stores customer order information
-7| Order_Details| Stores items included in each order
-8| Payments| Stores payment information
+-1| Customers| Stores customer information
+-2| Categories| Stores food categories
+-3| Menu_Items| Stores food items and prices
+-4| Job_Roles| Stores employee job roles
+-5| Employees| Stores employee information
+-6| Orders| Stores customer order information
+-7| Order_Details| Stores items included in each order
+-8| Payments| Stores payment information
 
 ✨ Main Features
 
@@ -93,9 +93,9 @@ Restaurant-Management-System/
 This project was completed as a group project by the following members:
 
 Team Member| Contributions
-Tangila Akter Riya | 252026 | Creating the project database tables.
-Sumaiya Akter Shimu | 252007 | Inserting data into the project tables.
-Hamim Ahsan Yamin | 252040 | Executing JOIN operations and creating the Entity Relationship (ER) Diagram.
+-Tangila Akter Riya | 252026 | Creating the project database tables.
+-Sumaiya Akter Shimu | 252007 | Inserting data into the project tables.
+-Hamim Ahsan Yamin | 252040 | Executing JOIN operations and creating the Entity Relationship (ER) Diagram.
 
 Individual Responsibilities
 
